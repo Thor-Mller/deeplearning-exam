@@ -1,0 +1,20 @@
+# Baseline: U-Net with an ImageNet-pretrained ResNet34 encoder, trained with BCE.
+# Override any value from the command line: --set loss=dice seed=1
+
+name: null                # run name; null = built from arch/encoder/weights/loss/seed
+data_root: data/CRACK500  # made by scripts/prepare_data.py
+out_dir: runs             # per-run folder: config.yaml, history.csv, best.pt
+results_csv: results/results.csv  # one row per finished run
+
+arch: unet                # unet | unetplusplus | fpn | deeplabv3plus
+encoder: resnet34         # any smp encoder, e.g. efficientnet-b0
+encoder_weights: imagenet # imagenet | null (train from scratch)
+
+loss: bce                 # bce | dice | bce_dice | focal
+epochs: 40
+batch_size: 8
+crop_size: 320            # random training patches; evaluation uses the full crop
+lr: 0.0003
+weight_decay: 0.0001
+num_workers: 2
+seed: 0

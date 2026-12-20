@@ -1,0 +1,25 @@
+# Dataset (download separately, see README)
+crack50020220509t090436z001/
+*.zip
+data/
+
+# Images and masks
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.tif
+*.tiff
+*.mat
+
+# Training outputs (checkpoints are large; results/results.csv IS committed)
+runs/
+*.pt
+__pycache__/
+
+# Word lock/temp files
+~$*
+~*.tmp
+
+# Keep figures meant for the report
+!figures/**/*.png
