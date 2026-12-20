@@ -34,6 +34,18 @@ On Google Colab, use `notebooks/colab_train.ipynb`.
 Each run writes `runs/<name>/config.yaml`, `history.csv` (per epoch) and `best.pt`,
 and appends one row to `results/results.csv`.
 
+## Evaluation and figures
+
+```bash
+python scripts/evaluate.py runs/<name>          # test metrics + figures/<name>_predictions.png
+python scripts/plot_history.py runs/*/          # figures/training_curves.png
+```
+
+**Data leakage note.** Six CRACK500 photos occur in both the test split and the
+train or val split. They are stored as rotated copies under the same file name, so 37 of the 1124 test
+crops are not truly unseen. `evaluate.py` reports metrics on the official test
+split and on the split without those crops.
+
 ## Method summary
 
 - **Training input:** random 320×320 patches with 90° rotations, flips and brightness/contrast jitter.
