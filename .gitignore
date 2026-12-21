@@ -23,3 +23,6 @@ __pycache__/
 
 # Keep figures meant for the report
 !figures/**/*.png
+
+# Local Python environment
+.venv/
