@@ -1,0 +1,5 @@
+name,arch,encoder,encoder_weights,loss,seed,epochs,best_epoch,val_ods,threshold,test_precision,test_recall,test_f1,test_iou,test_ods,test_ois,train_minutes
+unet_resnet34_pre_bce_s0,unet,resnet34,imagenet,bce,0,40,38,0.8187,0.45,0.7182,0.7799,0.7478,0.5972,0.7478,0.7432,27.0
+unet_resnet34_pre_dice_s0,unet,resnet34,imagenet,dice,0,40,35,0.812,0.95,0.7063,0.7856,0.7439,0.5922,0.7439,0.7054,27.3
+unet_resnet34_pre_bce_dice_s0,unet,resnet34,imagenet,bce_dice,0,40,32,0.8177,0.45,0.7161,0.7779,0.7457,0.5946,0.7459,0.7325,27.2
+unet_resnet34_pre_focal_s0,unet,resnet34,imagenet,focal,0,40,34,0.8137,0.45,0.7156,0.783,0.7478,0.5972,0.7478,0.7423,26.9

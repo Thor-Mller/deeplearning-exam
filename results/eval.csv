@@ -1,0 +1,9 @@
+name,test_set,n_crops,threshold,precision,recall,f1,iou,ods,ois
+unet_resnet34_pre_bce_s0,official,1124,0.45,0.7182,0.7799,0.7478,0.5972,0.7478,0.7432
+unet_resnet34_pre_bce_s0,no_leak,1087,0.45,0.7206,0.7767,0.7476,0.5969,0.7476,0.7425
+unet_resnet34_pre_dice_s0,official,1124,0.95,0.7063,0.7856,0.7439,0.5922,0.7439,0.7054
+unet_resnet34_pre_dice_s0,no_leak,1087,0.95,0.7078,0.7829,0.7435,0.5917,0.7435,0.7048
+unet_resnet34_pre_bce_dice_s0,official,1124,0.45,0.7161,0.7779,0.7457,0.5946,0.7459,0.7325
+unet_resnet34_pre_bce_dice_s0,no_leak,1087,0.45,0.7178,0.7746,0.7451,0.5938,0.7453,0.7314
+unet_resnet34_pre_focal_s0,official,1124,0.45,0.7156,0.783,0.7478,0.5972,0.7478,0.7423
+unet_resnet34_pre_focal_s0,no_leak,1087,0.45,0.7168,0.7799,0.747,0.5962,0.747,0.7413
